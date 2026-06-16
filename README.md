@@ -43,4 +43,3 @@
 </div>
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=pradeeeeeeeep)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pradeeeeeeeep&show_icons=true)
