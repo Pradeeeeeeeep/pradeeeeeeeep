@@ -1,14 +1,11 @@
 <div align="center">
-  <img height="200" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbzg0eHV4MXpnNnhqZXhsZ2h4aGk4dTBzbDUxZjJ6cm03MTB2b3d4MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/97e6IX0kayYTK/giphy.gif"  />
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"  />
 </div>
-
-###
-
 <h1 align="left">Hello 👋, I'm Pradeep</h1>
 
 ###
 
-<p align="left">I'm a AIML engineer , I'm currently learning MERN Stack, along with Machine Learning tools like Numpy, Pandas, Saikat learn.</p>
+<p align="left">🚀 AI/ML Engineer | MERN Stack Learner<br>💡 Passionate about Artificial Intelligence, Machine Learning, and Full-Stack Development.<br>🌱 Currently learning the MERN Stack and strengthening my Machine Learning skills with NumPy, Pandas, and Scikit-learn.<br>🎯 Focused on building data-driven applications and solving real-world problems through technology.</p>
 
 ###
 
@@ -41,7 +38,9 @@
 </div>
 
 ###
+<div align="center">
+<img src="[https://github.com/abozanona/pacman-contribution-graph/raw/main/assets/demo/breakout-dark.svg" />
+</div>
 
-<img src="https://raw.githubusercontent.com/maurodesouz/maurodesouz/snake-output/snake.svg" alt="Snake animation" />
-
-###
+![GitHub Streak](https://streak-stats.demolab.com?user=pradeeeeeeeep)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pradeeeeeeeep&show_icons=true)
